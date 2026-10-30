@@ -1,5 +1,10 @@
 Revision history for PostgreSQL extension semver.
 
+0.44.0  Unreleased
+      - Added v2 textual storage format (semver2) with legacy v1 compatibility,
+        64-bit extended hashing (`hash_semver_extended`), bigint and text
+        component accessors, and `to_semver1()` helper.
+
 0.43.0  2026-11-09T16:56:16Z
       - ***** WARNING: This release breaks compatibility with previous versions! ******
         Previous versions of the semver extension incorrectly allowed some
